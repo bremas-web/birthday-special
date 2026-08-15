@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Byyy 🎂</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOADING -->
+    <div class="loader" id="loader">
+        <div class="loader-heart">♥</div>
+        <p>Menyiapkan kejutan...</p>
+    </div>
+
+
+    <!-- PARTICLE BACKGROUND -->
+    <canvas id="particles"></canvas>
+
+
+    <!-- BALLOON -->
+    <div class="balloons">
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+    </div>
+
+
+    <!-- MUSIC -->
+    <button class="music-button" id="musicButton">
+        ♫
+    </button>
+
+    <audio id="birthdayMusic" loop>
+        <source src="music/birthday.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+    <div class="nav-menu">
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#story">
+            Story
+        </a>
+
+        <a href="#gallery">
+            Gallery
+        </a>
+
+        <a href="#timeline">
+            Memories
+        </a>
+
+        <a href="#letter">
+            Letter
+        </a>
+
+    </div>
+
+    <button
+        class="menu-button"
+        id="menuButton"
+        type="button"
+    >
+        ☰
+    </button>
+
+</nav>
+
+
+    <!-- HERO -->
+    <header class="hero" id="home">
+
+    <div class="hero-stars">
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+    </div>
+
+    <div class="hero-content">
+
+        <div class="hero-badge">
+            ✨ A SPECIAL DAY FOR SOMEONE SPECIAL ✨
+        </div>
+
+        <p class="hero-date">
+            17 • 08 • 2026
+        </p>
+
+        <h1>
+            Happy Birthday
+            <span id="personName">Nama Kamu</span>
+        </h1>
+
+        <div class="hero-divider">
+            <span>♡</span>
+        </div>
+
+        <p class="hero-message">
+            Hari ini dunia menjadi sedikit lebih indah,
+            karena pada hari inilah seseorang yang sangat luar biasa
+            dilahirkan. 💗
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#story" class="button primary">
+                Mulai Cerita ✨
+            </a>
+
+            <button
+                class="button secondary"
+                id="surpriseButton"
+            >
+                🎁 Ada Kejutan
+            </button>
+
+        </div>
+
+        <div class="scroll-indicator">
+
+            <span>SCROLL TO DISCOVER</span>
+
+            <div class="scroll-line"></div>
+
+            <span>↓</span>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+    <!-- COUNTDOWN -->
+    <section class="section countdown-section">
+
+        <div class="section-title">
+
+            <span>
+                THE SPECIAL DAY
+            </span>
+
+            <h2>
+                Satu hari yang layak dirayakan. 🎂
+            </h2>
+
+            <p>
+                Menuju hari spesial...
+            </p>
+
+        </div>
+
+
+        <div class="countdown">
+
+            <div class="time-box">
+
+                <strong id="days">
+                    00
+                </strong>
+
+                <small>
+                    Hari
+                </small>
+
+            </div>
+
+
+            <div class="time-box">
+
+                <strong id="hours">
+                    00
+                </strong>
+
+                <small>
+                    Jam
+                </small>
+
+            </div>
+
+
+            <div class="time-box">
+
+                <strong id="minutes">
+                    00
+                </strong>
+
+                <small>
+                    Menit
+                </small>
+
+            </div>
+
+
+            <div class="time-box">
+
+                <strong id="seconds">
+                    00
+                </strong>
+
+                <small>
+                    Detik
+                </small>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STORY -->
+    <section class="section" id="story">
+
+        <div class="section-title">
+
+            <span>
+                OUR LITTLE STORY
+            </span>
+
+            <h2>
+                Beberapa alasan kenapa hari ini spesial.
+            </h2>
+
+        </div>
+
+
+        <div class="story-container">
+
+
+            <div class="story-card">
+
+                <div class="story-icon">
+                    🌷
+                </div>
+
+                <small>
+                    01
+                </small>
+
+                <h3>
+                    Hari Pertama
+                </h3>
+
+                <p>
+                    Awalnya mungkin sederhana,
+                    tetapi dari sinilah banyak
+                    cerita indah dimulai.
+                </p>
+
+            </div>
+
+
+            <div class="story-card active">
+
+                <div class="story-icon">
+                    💫
+                </div>
+
+                <small>
+                    02
+                </small>
+
+                <h3>
+                    Kenangan
+                </h3>
+
+                <p>
+                    Setiap foto menyimpan cerita.
+                    Setiap tawa menjadi bagian
+                    dari perjalanan yang berharga.
+                </p>
+
+            </div>
+
+
+            <div class="story-card">
+
+                <div class="story-icon">
+                    💖
+                </div>
+
+                <small>
+                    03
+                </small>
+
+                <h3>
+                    Hari Ini
+                </h3>
+
+                <p>
+                    Semoga hari ini dipenuhi
+                    kebahagiaan, kejutan kecil,
+                    dan senyum yang tidak berhenti.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+     PREMIUM MEMORY GALLERY
+========================================= -->
+
+<section class="section premium-gallery" id="gallery">
+
+    <div class="section-title">
+
+        <span>
+            OUR MEMORY ALBUM
+        </span>
+
+        <h2>
+            Every picture tells a story. 📸
+        </h2>
+
+        <p>
+            Simpan foto-foto terbaik dan jadikan
+            halaman ini sebagai album kenangan kecil.
+        </p>
+
+    </div>
+
+
+    <!-- GALLERY TOOLBAR -->
+
+    <div class="gallery-toolbar">
+
+        <div class="gallery-info">
+
+            <span id="photoCount">
+                3 memories
+            </span>
+
+        </div>
+
+
+        <label class="premium-upload">
+
+            <span class="upload-icon">
+                +
+            </span>
+
+            Tambah Foto
+
+            <input
+                type="file"
+                id="photoInput"
+                accept="image/*"
+                multiple
+                hidden
+            >
+
+        </label>
+
+    </div>
+
+
+    <!-- GALLERY -->
+
+    <div
+        class="premium-gallery-grid"
+        id="galleryContainer"
+    >
+
+
+        <!-- PHOTO 1 -->
+
+        <article
+            class="memory-card large"
+            data-index="0"
+        >
+
+            <div class="memory-image">
+
+                  <img
+                        src="image/foto1.jpg"
+                        alt="Memory 1"
+        >
+
+                <div class="memory-overlay">
+
+                    <span>
+                        View Memory
+                    </span>
+
+                    <strong>
+                        ↗
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="memory-caption">
+
+                <small>
+                    MEMORY 01
+                </small>
+
+                <h3>
+                    A Beautiful Beginning ✨
+                </h3>
+
+                <p>
+                    A little moment worth remembering.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 2 -->
+
+        <article
+            class="memory-card"
+            data-index="1"
+        >
+
+            <div class="memory-image">
+
+                    <img
+                            src="image/foto2.jpg"
+                            alt="Memory 2"
+                >
+
+                <div class="memory-overlay">
+
+                    <span>
+                        View Memory
+                    </span>
+
+                    <strong>
+                        ↗
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="memory-caption">
+
+                <small>
+                    MEMORY 02
+                </small>
+
+                <h3>
+                    Sweet Moment 🎂
+                </h3>
+
+                <p>
+                    Happiness tastes a little sweeter today.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 3 -->
+
+        <article
+            class="memory-card"
+            data-index="2"
+        >
+
+            <div class="memory-image">
+
+                <img
+                        src="image/foto3.jpg"
+                        alt="Memory 3"
+                >
+
+                <div class="memory-overlay">
+
+                    <span>
+                        View Memory
+                    </span>
+
+                    <strong>
+                        ↗
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="memory-caption">
+
+                <small>
+                    MEMORY 03
+                </small>
+
+                <h3>
+                    A Special Day 💗
+                </h3>
+
+                <p>
+                    One day, many beautiful memories.
+                </p>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+
+    <!-- EMPTY STATE -->
+
+    <div
+        class="gallery-empty"
+        id="galleryEmpty"
+    >
+
+        <div>
+            📷
+        </div>
+
+        <h3>
+            Belum ada foto
+        </h3>
+
+        <p>
+            Tambahkan foto untuk membuat album ini
+            menjadi lebih personal.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     PHOTO LIGHTBOX
+========================================= -->
+
+<div
+    class="photo-lightbox"
+    id="photoLightbox"
+>
+
+    <div class="lightbox-background"></div>
+
+
+    <button
+        class="lightbox-close"
+        id="lightboxClose"
+    >
+        ×
+    </button>
+
+
+    <button
+        class="lightbox-arrow left"
+        id="lightboxPrev"
+    >
+        ‹
+    </button>
+
+
+    <div class="lightbox-content">
+
+        <div class="lightbox-image-wrapper">
+
+            <img
+                id="lightboxImage"
+                src=""
+                alt="Memory"
+            >
+
+        </div>
+
+
+        <div class="lightbox-details">
+
+            <small id="lightboxNumber">
+                MEMORY 01
+            </small>
+
+            <h3 id="lightboxTitle">
+                Beautiful Memory
+            </h3>
+
+            <p id="lightboxDescription">
+                A beautiful moment.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <button
+        class="lightbox-arrow right"
+        id="lightboxNext"
+    >
+        ›
+    </button>
+
+</div>
+
+    <!-- =========================================
+     CINEMATIC TIMELINE
+========================================= -->
+
+<section class="section memory-timeline" id="timeline">
+
+    <div class="section-title">
+
+        <span>
+            OUR JOURNEY
+        </span>
+
+        <h2>
+            Little moments,
+            big memories. ❤️
+        </h2>
+
+        <p>
+            Karena beberapa momen sederhana
+            ternyata menjadi bagian paling indah
+            dari sebuah cerita.
+        </p>
+
+    </div>
+
+
+    <div class="timeline-wrapper">
+
+
+        <!-- ITEM 01 -->
+
+        <div class="timeline-memory">
+
+            <div class="timeline-number">
+                01
+            </div>
+
+
+            <div class="timeline-photo">
+
+                <img
+                    src="image/foto4.jpg"
+                >
+
+                <span class="timeline-photo-label">
+                    THE BEGINNING
+                </span>
+
+            </div>
+
+
+            <div class="timeline-content">
+
+                <span class="timeline-date">
+                    CHAPTER ONE
+                </span>
+
+                <h3>
+                    Where the story began
+                </h3>
+
+                <p>
+                    Semua cerita indah selalu memiliki
+                    sebuah awal. Mungkin sederhana,
+                    tetapi suatu hari nanti kita akan
+                    melihat kembali momen ini dan
+                    tersenyum.
+                </p>
+
+                <div class="timeline-quote">
+                    “Every beautiful story starts
+                    with one little moment.”
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ITEM 02 -->
+
+        <div class="timeline-memory reverse">
+
+            <div class="timeline-number">
+                02
+            </div>
+
+
+            <div class="timeline-photo">
+
+                <img
+                    src="image/foto5.jpg"
+                    
+                >
+
+                <span class="timeline-photo-label">
+                    THE MOMENTS
+                </span>
+
+            </div>
+
+
+            <div class="timeline-content">
+
+                <span class="timeline-date">
+                    CHAPTER TWO
+                </span>
+
+                <h3>
+                    The moments we keep
+                </h3>
+
+                <p>
+                    Ada begitu banyak hal kecil yang
+                    mungkin terlihat biasa. Tawa,
+                    percakapan, perjalanan, dan
+                    kejadian random yang akhirnya
+                    menjadi kenangan.
+                </p>
+
+                <div class="timeline-quote">
+                    “The little things are actually
+                    the big things.”
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ITEM 03 -->
+
+        <div class="timeline-memory">
+
+            <div class="timeline-number">
+                03
+            </div>
+
+
+            <div class="timeline-photo">
+
+                <img
+                    src="image/foto6.jpg"
+                    
+                >
+
+                <span class="timeline-photo-label">
+                    TODAY
+                </span>
+
+            </div>
+
+
+            <div class="timeline-content">
+
+                <span class="timeline-date">
+                    CHAPTER THREE
+                </span>
+
+                <h3>
+                    And here we are...
+                </h3>
+
+                <p>
+                    Hari ini adalah halaman baru.
+                    Semoga tahun yang baru ini membawa
+                    lebih banyak alasan untuk tersenyum,
+                    lebih banyak mimpi yang tercapai,
+                    dan lebih banyak cerita indah.
+                </p>
+
+                <div class="timeline-quote">
+                    “The best chapters are still ahead.”
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+    <!-- LETTER -->
+    <section class="section" id="letter">
+
+        <div class="section-title">
+
+            <span>
+                A LETTER FOR YOU
+            </span>
+
+            <h2>
+                Ada sesuatu yang ingin disampaikan...
+            </h2>
+
+        </div>
+
+
+        <div class="letter-container">
+
+            <div class="letter" id="letterBox">
+
+                <div class="letter-paper">
+
+                    <span>
+                        FOR SOMEONE SPECIAL
+                    </span>
+
+                    <h2>
+                        Untuk seseorang yang spesial, Kekelengen ku
+                    </h2>
+
+                    <p>
+                        Selamat ulang tahun sayanggkuuu! 🎂
+                    </p>
+
+                    <p>
+                        Semoga bertambahnya usia kam
+                        membawa lebih banyak kebahagiaan,
+                        kesehatan, kesempatan,
+                        dan alasan untuk kam  tersenyum,
+                        .
+                    </p>
+
+                    <p>
+                        Jangan pernah berhenti bermimpi.
+                        Tetap menjadi versi terbaik
+                        dari dirindu.
+                    </p>
+
+                    <p>
+                        Semoga langkahndu selalu
+                        dipertemukan dengan hal-hal baik
+                        makin taat samaa orang tua ndu
+                        makin sayang sama keluarga 
+                        makan sayang sama ku juga hehehe 
+                        makin lancar rejekii nyaa hang hang hang
+
+                        
+                    </p>
+
+                    <p>
+                        Terima kasih sudah menjadi
+                        bagian dari cerita yang indah. I LOVE YOUUU SENGGKU
+                        💗
+                    </p>
+
+                    <h3>
+                        With Love,
+                        <br>
+                        Someone Who Cares About You ♡
+                    </h3>
+
+                </div>
+
+
+                <button
+                    class="open-letter"
+                    id="openLetter"
+                >
+                    Buka Surat 💌
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WISH -->
+    <section class="section">
+
+        <div class="section-title">
+
+            <span>
+                MAKE A WISH
+            </span>
+
+            <h2>
+                Tulis satu harapan untuk tahun ini. ✨
+            </h2>
+
+        </div>
+
+
+        <div class="wish-container">
+
+            <input
+                type="text"
+                id="wishInput"
+                placeholder="Tulis harapanmu..."
+            >
+
+            <button
+                class="button primary"
+                id="wishButton"
+            >
+                Kirim Harapan ✨
+            </button>
+
+            <p id="wishResult"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL -->
+    <section class="section">
+
+        <div class="final-card">
+
+            <div class="final-star">
+                ✦
+            </div>
+
+            <span>
+                ONE LAST THING
+            </span>
+
+            <h2>
+                May your next chapter
+                <br>
+                be your best one yet. 💖
+            </h2>
+
+            <button
+                class="button primary big"
+                id="celebrateButton"
+            >
+                Celebrate! 🎉
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- SURPRISE -->
+    <div
+    class="surprise-modal"
+    id="surpriseModal"
+>
+
+    <div class="surprise-modal-content">
+
+        <button
+            type="button"
+            class="close-modal"
+            id="closeModal"
+        >
+            ✕
+        </button>
+
+
+        <div class="surprise-icon">
+            🎁
+        </div>
+
+
+        <p class="surprise-small-title">
+            A LITTLE SURPRISE FOR YOU
+        </p>
+
+
+        <h2>
+            HAPPY BIRTHDAY ❤️
+        </h2>
+
+
+        <div class="surprise-photo-wrapper">
+
+            <img
+                src="image/surprise.jpg"
+                alt="Our Special Memory"
+                class="surprise-photo"
+            >
+
+        </div>
+
+
+        <p class="surprise-message">
+
+            Semoga hari ini menjadi salah satu
+            hari paling indah dalam hidupndu.
+            Terima kasih sudah menjadi seseorang
+            yang begitu spesial untuk ku sengg. ❤️
+
+        </p>
+
+
+        <div class="surprise-hearts">
+            ❤️ 💕 ✨ 💗
+        </div>
+
+
+        <button
+            type="button"
+            class="celebrate-again"
+            id="celebrateAgain"
+        >
+            🎉 Celebrate Again
+        </button>
+
+    </div>
+
+</div>
+
+
+    <footer>
+
+        Made with
+        <span>♥</span>
+        for a very special birthday.
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</ht
